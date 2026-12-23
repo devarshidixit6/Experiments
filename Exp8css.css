@@ -1,0 +1,38 @@
+.container {
+    border: 2px solid black;
+    text-align: center;
+    padding: 10px 20px 40px;
+    margin: 20px;
+}
+
+.card {
+    display: inline-block;
+    width: 220px;
+    padding: 10px;
+    margin: 5px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px lightgray;
+}
+
+.circle {
+    width: 70px;
+    height: 70px;
+    background-color: #0080ff;
+    color: white;
+    border-radius: 50%;
+    line-height: 70px;
+    font-weight: bold;
+    margin: auto;
+}
+
+h3 {
+    font-size: 16px;
+    margin: 10px 0 5px;
+}
+
+p {
+    font-size: 13px;
+    color: #666666;
+    margin: 3px;
+}
